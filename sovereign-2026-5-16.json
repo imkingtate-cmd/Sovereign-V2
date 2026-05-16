@@ -1,0 +1,191 @@
+{
+  "bonusXP": 5000,
+  "bonusTodayXP": 0,
+  "streak": 0,
+  "lastDate": "2026-5-16",
+  "pendingStatPoints": 0,
+  "stats": {
+    "str": 0,
+    "int": 0,
+    "end": 0,
+    "cha": 0
+  },
+  "dmCount": 0,
+  "hijackIndia": 0,
+  "hijackJada": 0,
+  "energy": 0,
+  "mood": 0,
+  "dailyRating": 0,
+  "p1": "",
+  "p2": "",
+  "p3": "",
+  "completed": {},
+  "completedDate": {},
+  "creators": [],
+  "crm": [],
+  "vips": [],
+  "schedule": [],
+  "incomeTarget": 15000,
+  "transactions": [],
+  "contacts": [],
+  "mentors": [],
+  "networkTargets": [],
+  "network": {
+    "build": [],
+    "drain": []
+  },
+  "ivySaved": 0,
+  "dadFund": 0,
+  "assets": 0,
+  "liabilities": 0,
+  "netWorthHistory": [],
+  "investments": [],
+  "retirementAccounts": [],
+  "credit": {
+    "score": "",
+    "util": ""
+  },
+  "incomeStreams": [],
+  "realEstate": [],
+  "insurances": [],
+  "businessEntities": [],
+  "estateData": {
+    "willDone": false,
+    "trustDone": false,
+    "beneficiaries": "",
+    "attorney": "",
+    "notes": ""
+  },
+  "boysLetters": [],
+  "sonMilestones": {
+    "amour": [],
+    "sire": []
+  },
+  "freedomDone": {},
+  "sonsData": {
+    "amour": {
+      "dob": "",
+      "personality": "",
+      "interests": "",
+      "school": "",
+      "notes": ""
+    },
+    "sire": {
+      "dob": "",
+      "personality": "",
+      "interests": "",
+      "school": "",
+      "notes": ""
+    }
+  },
+  "lifeLessons": [],
+  "familyTraditions": [],
+  "educationPlan": {
+    "amour": {
+      "fund529": 0,
+      "targetSchool": "",
+      "notes": ""
+    },
+    "sire": {
+      "fund529": 0,
+      "targetSchool": "",
+      "notes": ""
+    }
+  },
+  "custodyNotes": "",
+  "legalDocs": [],
+  "bodyStats": {
+    "weight": "",
+    "height": "",
+    "water": 0,
+    "sleep": 0,
+    "sleepQ": 0,
+    "meals": 0,
+    "protein": 0,
+    "junk": 0
+  },
+  "sleepTags": [],
+  "workoutEx": {},
+  "workoutHistory": {},
+  "medical": [],
+  "books": [],
+  "wins": [],
+  "skills": [],
+  "energyHistory": {},
+  "revenueHistory": {},
+  "jMain": "",
+  "jGrat": "",
+  "jWins": "",
+  "jShad": "",
+  "insL": "",
+  "shadowHistory": [],
+  "vis1": "",
+  "vis3": "",
+  "vis10": "",
+  "season": {
+    "num": 1,
+    "title": "THE FOUNDATION",
+    "goal": "$15K/month",
+    "startDate": "",
+    "days": 90
+  },
+  "achievements": {},
+  "bossesDefeated": {},
+  "weekDays": [],
+  "assessRatings": {},
+  "lifeEvents": [],
+  "annualReviews": [],
+  "bucketList": [],
+  "decisions": [],
+  "lifeEras": [],
+  "northStarGoals": {
+    "y5": "",
+    "y10": "",
+    "y20": ""
+  },
+  "cachedRank": "A",
+  "weightLog": {},
+  "sleepLog": {},
+  "macroTargets": {
+    "protein": 180,
+    "carbs": 200,
+    "fats": 60,
+    "cals": 2200
+  },
+  "difficulty": "normal",
+  "dailyQuest": {
+    "date": "",
+    "targets": {},
+    "done": {}
+  },
+  "skillTree": {
+    "deepwork": 0,
+    "persuasion": 0,
+    "combat": 0,
+    "strategy": 0,
+    "writing": 0,
+    "coding": 0,
+    "language": 0,
+    "presence": 0
+  },
+  "prs": {
+    "squat": 0,
+    "bench": 0,
+    "deadlift": 0,
+    "press": 0,
+    "pullup": 0
+  },
+  "shadowArmy": [],
+  "moodHistory": {},
+  "medSessions": 0,
+  "measurements": [],
+  "supplements": [],
+  "suppLog": {},
+  "focusLog": {},
+  "readingLog": [],
+  "knowledgeVault": [],
+  "violations": [],
+  "customLaws": [],
+  "shadowPatterns": [],
+  "gratitudeLog": {}
+}
